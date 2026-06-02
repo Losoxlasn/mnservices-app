@@ -1,0 +1,14 @@
+[
+  {
+    "code": "MN",
+    "brand": "MN SERVICES",
+    "welcome": "Bienvenue chez MN SERVICES\nTapez MENU",
+    "instanceId": "instance157536",
+    "token": "bv3vvnlv5d9pjlmb",
+    "services": [
+      { "nom": "Bot WhatsApp Business", "prix": 150 },
+      { "nom": "IA Marketing", "prix": 300 },
+      { "nom": "Licence Revendeur", "prix": 500 }
+    ]
+  }
+]
