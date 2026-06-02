@@ -15,7 +15,7 @@ dotenv.config();
 const app = express();
 app.use(bodyParser.json());
 
-const PORT = 4000;
+const PORT = process.env.PORT || 4000;
 const INSTANCE_ID = process.env.ULTRAMSG_INSTANCE_ID;
 const TOKEN = process.env.ULTRAMSG_TOKEN;
 
@@ -81,7 +81,7 @@ const payMenu = (total) => `💳 Paiement
 
 Montant : ${total} FCFA
 
-📌 Wave / OM : 77 000 00 00
+📌 Wave / OM : 77 208 04 16
 
 ➡️ Envoyez la *référence de transaction*`;
 
@@ -235,7 +235,7 @@ app.post("/whatsapp/webhook", async (req, res) => {
 // ===============================
 
 app.get("/", (req, res) => {
-  res.send("MN Services API opérationnelle");
+  res.send("MN Services API en ligne 🚀");
 });
 
 app.listen(PORT, () => {
